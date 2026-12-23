@@ -6,7 +6,7 @@
 
 An inspired-by Santal 33 formula written the way a working perfumer writes one: top, heart and base accords in grams, a 20.00 g concentrate diluted 20:80 with 78.0 g perfumer's alcohol and 2.0 g distilled water to a 100 g batch, inside the 1000-character gate.
 
-Trace materials sit at bench-realistic levels — isobutyl quinoline 0.15 g and rectified birch tar 0.05 g for the leather facet, orris butter for iris, cypriol for papyrus, Australian sandalwood and ambroxan carrying the base. The program asserts the concentrate and batch totals before writing the formula, its 7-day concentrate rest and 21-day maceration, and specific safety cautions including a 24-hour patch test.
+Trace materials sit at bench-realistic levels — isobutyl quinoline 0.15 g and rectified birch tar 0.05 g for the leather facet, orris butter for iris, cypriol for papyrus, sandalwood and ambroxan carrying the base. The accords are grouped as a perfumer would group them (violet leaf in the green top, Hedione in the heart). The program asserts the concentrate and batch totals before writing the formula, its 7-day concentrate rest, 21-day maceration, chill-and-refilter step if the water clouds it, a 48-hour rest after filtering, the expected drydown, and specific safety cautions including gloves for the quinoline and birch tar and a 24-hour patch test.
 
 ## Run it
 
